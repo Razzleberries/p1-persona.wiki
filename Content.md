@@ -9,3 +9,5 @@ The tools in which I use to make things are what describes a big part of me, but
 What aesthetic, identity, and tone do you want to convey? 
 
 Choatic creativity done in an organized fashion, a lot of people think chaos and organization are not compatible. I think otherwise, it is always good to keep your supplies organized and well kept to preserve them for future use. I want to express the fun I have while creating things and I want to show that I am a Problem Sleuth.
+
+50 words about my face and other things: nomadic, chaotic, loud, social, talkative, blunt, fast speaker,  space case, distractable, 
